@@ -1,0 +1,6 @@
+{
+  "name": "Fête — Party Planner Shopping Agent",
+  "description": "Plan gatherings, optimize budgets, and build scaled shopping lists from a curated built-in party catalog with zero external API keys required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
